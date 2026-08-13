@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Polling Booth Locator</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+<div class="chat-container">
+
+    <h1>📍 Polling Booth Locator</h1>
+
+    <p>Select your State and City</p>
+
+    <br>
+
+    <select id="state">
+
+        <option value="">Select State</option>
+
+        <option>Uttar Pradesh</option>
+
+        <option>Maharashtra</option>
+
+        <option>Delhi</option>
+
+        <option>Rajasthan</option>
+
+        <option>Bihar</option>
+
+    </select>
+
+    <br><br>
+
+    <select id="city">
+
+        <option value="">Select City</option>
+
+        <option>Lucknow</option>
+
+        <option>Kanpur</option>
+
+        <option>Mumbai</option>
+
+        <option>Delhi</option>
+
+        <option>Jaipur</option>
+
+    </select>
+
+    <br><br>
+
+    <button onclick="findBooth()">
+
+        Find Polling Booth
+
+    </button>
+
+    <br><br>
+
+    <div id="boothResult"></div>
+
+    <br>
+
+    <a href="/dashboard">
+
+        <button>
+
+            Back To Dashboard
+
+        </button>
+
+    </a>
+
+</div>
+
+<script src="/js/polling.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>SmartVote Admin Panel</title>
+
+    <link rel="stylesheet"
+        href="/css/admin.css">
+
+</head>
+
+<body>
+
+    <!-- =================================
+         ADMIN HEADER
+    ================================== -->
+
+    <header>
+
+        <div class="logo">
+            🛡️ SmartVote Admin
+        </div>
+
+        <button id="logoutBtn">
+            Logout
+        </button>
+
+    </header>
+
+
+    <!-- =================================
+         MAIN CONTAINER
+    ================================== -->
+
+    <main>
+
+        <h1>
+            Admin Dashboard
+        </h1>
+
+
+        <!-- =================================
+             ADMIN STATISTICS
+        ================================== -->
+
+        <div class="cards">
+
+
+            <!-- Total Users -->
+
+            <div class="card">
+
+                <h2>
+                    Total Users
+                </h2>
+
+                <h3 id="totalUsers">
+                    0
+                </h3>
+
+            </div>
+
+
+            <!-- Total Voters -->
+
+            <div class="card">
+
+                <h2>
+                    Total Voters
+                </h2>
+
+                <h3 id="totalVoters">
+                    0
+                </h3>
+
+            </div>
+
+
+            <!-- Total Feedback -->
+
+            <div class="card">
+
+                <h2>
+                    Total Feedback
+                </h2>
+
+                <h3 id="totalFeedback">
+                    0
+                </h3>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================
+             DASHBOARD CHARTS
+        ================================== -->
+
+        <section class="charts">
+
+            <div class="chart-card">
+
+                <h2>
+                    Users & Voters Statistics
+                </h2>
+
+                <canvas id="usersChart"></canvas>
+
+            </div>
+
+
+            <div class="chart-card">
+
+                <h2>
+                    Feedback Statistics
+                </h2>
+
+                <canvas id="feedbackChart"></canvas>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             REGISTERED USERS
+        ================================== -->
+
+        <section>
+
+            <h2>
+                Registered Users
+            </h2>
+
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>ID</th>
+
+                            <th>Name</th>
+
+                            <th>Email</th>
+
+                            <th>Mobile</th>
+
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="userTable">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <br>
+
+
+        <!-- =================================
+             REGISTERED VOTERS
+        ================================== -->
+
+        <section>
+
+            <h2>
+                Registered Voters
+            </h2>
+
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>ID</th>
+
+                            <th>Name</th>
+
+                            <th>Email</th>
+
+                            <th>Mobile</th>
+
+                            <th>Voter ID</th>
+
+                            <th>Date</th>
+
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="voterTable">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <br>
+
+
+        <!-- =================================
+             USER FEEDBACK
+        ================================== -->
+
+        <section>
+
+            <h2>
+                User Feedback
+            </h2>
+
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>ID</th>
+
+                            <th>Name</th>
+
+                            <th>Email</th>
+
+                            <th>Rating</th>
+
+                            <th>Message</th>
+
+                            <th>Date</th>
+
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="feedbackTable">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <br><br>
+
+
+        <!-- =================================
+             STATUS MESSAGE
+        ================================== -->
+
+        <div id="adminMessage"></div>
+
+    </main>
+
+
+    <!-- =================================
+         CHART.JS
+    ================================== -->
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/chart.js">
+    </script>
+
+
+    <!-- =================================
+         ADMIN JAVASCRIPT
+    ================================== -->
+
+    <script
+        src="/js/admin.js">
+    </script>
+
+
+</body>
+
+</html>

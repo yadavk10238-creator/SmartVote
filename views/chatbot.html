@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SmartVote AI Chatbot</title>
+
+    <link rel="stylesheet"
+          href="/css/chatbot.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+
+            🤖 SmartVote AI Assistant
+
+        </div>
+
+        <a href="/dashboard">
+
+            <button>
+
+                Back To Dashboard
+
+            </button>
+
+        </a>
+
+    </header>
+
+    <main>
+
+        <div class="chat-container">
+
+            <div class="chat-header">
+
+                <h2>
+
+                    AI Election Assistant
+
+                </h2>
+
+                <p>
+
+                    Ask anything about Voting & Elections
+
+                </p>
+
+            </div>
+
+            <div
+                id="chatBox"
+                class="chat-box">
+
+                <div class="bot-message">
+
+                    👋 Hello!
+
+                    <br><br>
+
+                    I am SmartVote AI.
+
+                    <br><br>
+
+                    You can ask me questions like:
+
+                    <br><br>
+
+                    • Who can vote?
+
+                    <br>
+
+                    • How to register as a voter?
+
+                    <br>
+
+                    • What documents are required?
+
+                    <br>
+
+                    • How to find polling booth?
+
+                    <br>
+
+                    • How to search voter ID?
+
+                </div>
+                                <div id="typingIndicator"
+                     class="typing">
+
+                    AI is typing...
+
+                </div>
+
+            </div>
+
+            <div class="chat-input">
+
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Type your question here...">
+
+                <button
+                    onclick="sendMessage()">
+
+                    Send
+
+                </button>
+                <button onclick="clearChat()">
+
+    Clear
+
+</button>
+
+            </div>
+
+        </div>
+<!-- ===================================
+Admin Charts
+=================================== -->
+
+<h2>Dashboard Analytics</h2>
+
+<div class="chart-container">
+
+    <div class="chart-card">
+
+        <h3>User Statistics</h3>
+
+        <canvas id="usersChart"></canvas>
+
+    </div>
+
+    <div class="chart-card">
+
+        <h3>Feedback Statistics</h3>
+
+        <canvas id="feedbackChart"></canvas>
+
+    </div>
+
+</div>
+    </main>
+    <script src="/js/chatbot.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+
+</html>

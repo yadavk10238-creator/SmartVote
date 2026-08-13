@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartVote - Digital Voter Awareness Platform</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <div class="logo">
+        SmartVote
+    </div>
+
+    <nav>
+
+        <a href="#">Home</a>
+
+        <a href="#about">About</a>
+
+        <a href="#eligibility">Eligibility</a>
+
+        <a href="#news">News</a>
+
+        <a href="#contact">Contact</a>
+
+        <a href="/login">Login</a>
+
+    </nav>
+
+</header>
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-text">
+
+            <h2>
+                Vote Today,
+                <br>
+                Shape Tomorrow
+            </h2>
+
+            <p>
+                SmartVote is a Digital Platform that spreads voter awareness,
+                educates citizens about elections, and encourages every eligible
+                citizen to participate in democracy.
+            </p>
+
+            <a href="#eligibility" class="btn">
+                Check Eligibility
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                src="/images/hero-banner.png"
+                alt="SmartVote Banner"
+            >
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= ABOUT SECTION ================= -->
+
+<section class="about" id="about">
+
+    <div class="about-content">
+
+        <div class="about-image">
+
+            <img
+                src="/images/about.png"
+                alt="About SmartVote"
+            >
+
+        </div>
+
+        <div class="about-text">
+
+            <h2>About SmartVote</h2>
+
+            <p>
+                SmartVote is a digital voter awareness platform designed
+                to educate citizens about elections, voting rights,
+                voter registration, and democratic participation.
+            </p>
+
+            <ul>
+
+                <li>✔ Digital Voter Awareness</li>
+                <li>✔ Election Information</li>
+                <li>✔ Voting Eligibility Checker</li>
+                <li>✔ Responsible Voting Education</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= ELIGIBILITY SECTION ================= -->
+
+<section class="eligibility" id="eligibility">
+
+    <h2>
+        Check Your Voting Eligibility
+    </h2>
+
+    <div class="eligibility-box">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter Your Name"
+        >
+
+        <input
+            type="number"
+            id="age"
+            placeholder="Enter Your Age"
+        >
+
+        <input
+            type="text"
+            id="nation"
+            placeholder="Enter Nationality"
+        >
+
+        <button onclick="checkEligibility()">
+            Check Eligibility
+        </button>
+
+        <p id="result"></p>
+
+    </div>
+
+</section>
+
+<!-- ================= NEWS SECTION ================= -->
+
+<section class="news" id="news">
+
+    <h2>
+        Latest Election News
+    </h2>
+
+    <div class="news-container">
+
+        <div class="news-card">
+
+            <img
+                src="/images/news1.jpg"
+                alt="Election Awareness"
+            >
+
+            <h3>
+                Election Commission Launches Awareness Campaign
+            </h3>
+
+            <p>
+                The Election Commission has started a nationwide
+                campaign to encourage young citizens to register
+                and cast their vote.
+            </p>
+
+            <a href="#" class="news-btn">
+                Read More
+            </a>
+
+        </div>
+
+
+        <div class="news-card">
+
+            <img
+                src="/images/news2.jpg"
+                alt="First Time Voters"
+            >
+
+            <h3>
+                Millions of First-Time Voters Ready
+            </h3>
+
+            <p>
+                Colleges and universities are organizing voter
+                awareness programs to motivate first-time voters.
+            </p>
+
+            <a href="#" class="news-btn">
+                Read More
+            </a>
+
+        </div>
+
+
+        <div class="news-card">
+
+            <img
+                src="/images/news3.jpg"
+                alt="Digital Awareness"
+            >
+
+            <h3>
+                Digital Platforms Increase Voter Awareness
+            </h3>
+
+            <p>
+                Social media and digital platforms are helping
+                citizens understand voting rights and democracy.
+            </p>
+
+            <a href="#" class="news-btn">
+                Read More
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CONTACT SECTION ================= -->
+
+<section class="contact" id="contact">
+
+    <h2>
+        Contact Us
+    </h2>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h3>
+                Get In Touch
+            </h3>
+
+            <p>
+                <strong>Email:</strong>
+                smartvote@gmail.com
+            </p>
+
+            <p>
+                <strong>Phone:</strong>
+                +91 9876543210
+            </p>
+
+            <p>
+                <strong>Address:</strong>
+                New Delhi, India
+            </p>
+
+        </div>
+
+        <div class="contact-form">
+
+            <input
+                type="text"
+                placeholder="Enter Your Name"
+            >
+
+            <input
+                type="email"
+                placeholder="Enter Your Email"
+            >
+
+            <textarea
+                rows="6"
+                placeholder="Enter Your Message"
+            ></textarea>
+
+            <button>
+                Send Message
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= FOOTER ================= -->
+<footer>
+
+    <p>
+        © 2026 SmartVote | Digital Voter Awareness Platform
+    </p>
+
+</footer>
+
+<!-- ================= BACK TO TOP BUTTON ================= -->
+<button
+    id="topBtn"
+    onclick="topFunction()"
+>
+    ↑
+</button>
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="/js/script.js"></script>
+
+</body>
+
+</html>

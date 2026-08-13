@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>SmartVote Dashboard</title>
+
+    <link
+        rel="stylesheet"
+        href="/css/dashboard.css">
+
+</head>
+
+<body>
+
+
+    <!-- =================================
+         HEADER
+    ================================== -->
+
+    <header>
+
+        <div class="logo">
+            🗳️ SmartVote
+        </div>
+
+
+        <nav>
+
+            <a href="/">
+                Home
+            </a>
+
+            <a href="#">
+                Awareness
+            </a>
+
+            <a href="/news">
+                News
+            </a>
+
+            <a href="/polling">
+                Polling Booth
+            </a>
+
+            <a href="/chatbot">
+                AI Chatbot
+            </a>
+
+            <button id="logoutBtn">
+                Logout
+            </button>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- =================================
+         MAIN CONTENT
+    ================================== -->
+
+    <main>
+
+
+        <h1>
+
+            Welcome,
+            <span id="username"></span> 👋
+
+        </h1>
+
+
+        <p>
+            Welcome to the SmartVote Digital
+            Voter Awareness Platform.
+        </p>
+
+
+
+        <!-- =================================
+             DASHBOARD CARDS
+        ================================== -->
+
+        <section class="cards">
+
+
+            <!-- Voter Awareness -->
+
+            <div class="card">
+
+                <h2>
+                    🗳️ Voter Awareness
+                </h2>
+
+                <p>
+                    Learn about voting rights
+                    and responsibilities.
+                </p>
+
+            </div>
+
+
+
+            <!-- Election News -->
+
+            <div class="card">
+
+                <h2>
+                    📢 Election News
+                </h2>
+
+                <p>
+                    Stay updated with the
+                    latest election news.
+                </p>
+
+                <br>
+
+                <a href="/news">
+
+                    <button>
+                        Open News
+                    </button>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- Polling Booth -->
+
+            <div class="card">
+
+                <h2>
+                    📍 Polling Booth
+                </h2>
+
+                <p>
+                    Find your nearest
+                    polling booth.
+                </p>
+
+                <br>
+
+                <a href="/polling">
+
+                    <button>
+                        Open Polling Booth
+                    </button>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- AI Chatbot -->
+
+            <div class="card">
+
+                <h2>
+                    🤖 AI Chatbot
+                </h2>
+
+                <p>
+                    Ask election-related
+                    questions instantly.
+                </p>
+
+                <br>
+
+                <a href="/chatbot">
+
+                    <button>
+                        Open Chatbot
+                    </button>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- Voter Search -->
+
+            <div class="card">
+
+                <h2>
+                    🆔 Voter Search
+                </h2>
+
+                <p>
+                    Search your Voter ID
+                    details instantly.
+                </p>
+
+                <br>
+
+                <a href="/voter-search">
+
+                    <button>
+                        Open Voter Search
+                    </button>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- Voter Registration -->
+
+            <div class="card">
+
+                <h2>
+                    📝 Voter Registration
+                </h2>
+
+                <p>
+                    Register yourself as a
+                    voter through SmartVote.
+                </p>
+
+                <br>
+
+                <a href="/voter-registration">
+
+                    <button>
+                        Register As Voter
+                    </button>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- Feedback -->
+
+            <div class="card">
+
+                <h2>
+                    ⭐ Feedback
+                </h2>
+
+                <p>
+                    Share your experience
+                    with SmartVote.
+                </p>
+
+                <br>
+
+                <a href="/feedback">
+
+                    <button>
+                        Give Feedback
+                    </button>
+
+                </a>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =================================
+         LOGIN / LOGOUT SCRIPT
+    ================================== -->
+
+    <script>
+
+        const token =
+            localStorage.getItem("token");
+
+        const userData =
+            localStorage.getItem("user");
+
+
+        // ================================
+        // Check Login
+        // ================================
+
+        if (!token || !userData) {
+
+            alert("Please Login First");
+
+            window.location.href =
+                "/login";
+
+        }
+
+
+        // ================================
+        // Display Username
+        // ================================
+
+        else {
+
+            const user =
+                JSON.parse(userData);
+
+            document.getElementById(
+                "username"
+            ).innerText =
+                user.fullname;
+
+        }
+
+
+        // ================================
+        // Logout
+        // ================================
+
+        document.getElementById(
+            "logoutBtn"
+        ).addEventListener(
+            "click",
+            () => {
+
+                localStorage.removeItem(
+                    "token"
+                );
+
+                localStorage.removeItem(
+                    "user"
+                );
+
+                alert(
+                    "Logout Successful"
+                );
+
+                window.location.href =
+                    "/login";
+
+            }
+        );
+
+    </script>
+
+
+
+    <!-- Dashboard JavaScript -->
+
+    <script src="/js/dashboard.js"></script>
+
+
+</body>
+
+</html>

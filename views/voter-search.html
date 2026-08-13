@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Voter Search - SmartVote</title>
+
+    <link
+        rel="stylesheet"
+        href="/css/style.css">
+
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <h1>🔎 Voter Search</h1>
+
+        <p>
+            Search your registered voter information
+        </p>
+
+        <br>
+
+        <input
+            type="text"
+            id="voterId"
+            placeholder="Enter Voter ID">
+
+        <br><br>
+
+        <button onclick="searchVoter()">
+            Search Voter
+        </button>
+
+        <br><br>
+
+        <div id="searchResult"></div>
+
+        <br>
+
+        <a href="/dashboard">
+
+            <button>
+                Back To Dashboard
+            </button>
+
+        </a>
+
+    </div>
+
+
+    <script src="/js/voter-search.js"></script>
+
+</body>
+
+</html>

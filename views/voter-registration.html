@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Voter Registration - SmartVote</title>
+
+    <link rel="stylesheet"
+        href="/css/style.css">
+
+</head>
+
+<body>
+
+<div class="chat-container">
+
+    <h1>🗳️ Voter Registration</h1>
+
+    <p>Register your voter information with SmartVote</p>
+
+    <br>
+
+    <input
+        type="text"
+        id="name"
+        placeholder="Enter Full Name">
+
+    <br><br>
+
+    <input
+        type="email"
+        id="email"
+        placeholder="Enter Email">
+
+    <br><br>
+
+    <input
+        type="text"
+        id="mobile"
+        placeholder="Enter Mobile Number">
+
+    <br><br>
+
+    <input
+        type="text"
+        id="voter_id"
+        placeholder="Enter Voter ID (Optional)">
+
+    <br><br>
+
+    <button onclick="registerVoter()">
+        Register as Voter
+    </button>
+
+    <br><br>
+
+    <div id="voterResult"></div>
+
+    <br>
+
+    <a href="/dashboard">
+        <button>
+            Back To Dashboard
+        </button>
+    </a>
+
+</div>
+
+<script src="/js/voter-registration.js"></script>
+
+</body>
+
+</html>

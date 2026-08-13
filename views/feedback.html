@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Feedback - SmartVote</title>
+
+   <link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+<div class="chat-container">
+
+    <h1>⭐ Feedback</h1>
+
+    <p>Share your experience with SmartVote</p>
+
+    <br>
+
+    <input
+        type="text"
+        id="name"
+        placeholder="Enter Your Name">
+
+    <br><br>
+
+    <input
+        type="email"
+        id="email"
+        placeholder="Enter Your Email">
+
+    <br><br>
+
+    <select id="rating">
+
+        <option value="">Select Rating</option>
+        <option>⭐ 1</option>
+        <option>⭐⭐ 2</option>
+        <option>⭐⭐⭐ 3</option>
+        <option>⭐⭐⭐⭐ 4</option>
+        <option>⭐⭐⭐⭐⭐ 5</option>
+
+    </select>
+
+    <br><br>
+
+    <textarea
+        id="message"
+        rows="5"
+        placeholder="Write your feedback..."></textarea>
+
+    <br><br>
+
+    <button onclick="submitFeedback()">
+        Submit Feedback
+    </button>
+
+    <br><br>
+
+    <div id="feedbackResult"></div>
+
+    <br>
+
+    <a href="/dashboard">
+        <button>
+            Back To Dashboard
+        </button>
+    </a>
+
+</div>
+
+<script src="/js/feedback.js"></script>
+
+</body>
+</html>
